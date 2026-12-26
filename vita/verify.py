@@ -25,13 +25,13 @@ with zipfile.ZipFile(vpk) as z:
  for i in range(n):
   a,fmt,size,cap,b=struct.unpack_from('<HHIII',s,20+16*i)
   fields[s[k+a:].split(b'\0')[0]]=s[d+b:d+b+size].rstrip(b'\0')
- for key,value in dict(TITLE='Soldier of Fortune',STITLE='Soldier of Fortune',APP_VER='01.88',TITLE_ID='OMRC10013').items():
+ for key,value in dict(TITLE='Soldier of Fortune',STITLE='Soldier of Fortune',APP_VER='01.89',TITLE_ID='OMRC10013').items():
   assert fields[key.encode()]==value.encode()
   print(key,value)
 elf=Path('sof.elf').read_bytes()
 assert elf[:6]==b'\x7fELF\x01\x01' and struct.unpack_from('<H',elf,18)[0]==40
-assert b'openMERC Vita 0.2.0' in elf and b'v0.2.0' in elf
-print('Game version 0.2.0')
+assert b'openMERC Vita 0.2.1' in elf and b'v0.2.1' in elf
+print('Game version 0.2.1')
 syms=subprocess.check_output([sdk/'arm-vita-eabi-nm','sof.elf'],text=True)
 assert 'scePowerSetArmClockFrequency' not in syms
 assert 'splashscreen' not in syms.lower()

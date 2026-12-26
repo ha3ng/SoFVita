@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 #include "../src/merc/engine/src/common/ko_game.inc"
-int language16,captionLife16,captionId16;
+// English on first launch. A saved selection (including Korean, 0) overrides it.
+int language16=1;
+int captionLife16,captionId16;
 static struct {char ref[64];char*raw;char*lines[256];} pack16[256];
 void package16(const char*name){
  if(!name||strstr(name,".."))return;
