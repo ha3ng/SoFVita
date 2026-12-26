@@ -15,7 +15,12 @@ mkdir -p arm
 for file in main.c campaign.c "$D"/../client/fx/fx_eft.c "$D"/../server/{sv_world,sv_pmove}.c "$D"/om_tess.c "$D"/{collision,crc,md4,shared/shared,sof_pmove}.c; do
  obj=arm/$(basename "$file" .c).o
  if [[ "$file" == main.c || "$file" == campaign.c || ! "$obj" -nt "$file" ]]; then
- arm-vita-eabi-gcc "${args[@]:0:9}" -mtune=cortex-a9 -fno-math-errno -DVITA -DCAMPAIGN -c "$file" -o "$obj"
+ # Reproduce the three common objects used in the 0.2.0_Test release.
+ tune=(-mtune=cortex-a9 -fno-math-errno)
+ case "$obj" in
+  arm/om_tess.o|arm/shared.o|arm/sof_pmove.o) tune=() ;;
+ esac
+ arm-vita-eabi-gcc "${args[@]:0:9}" "${tune[@]}" -DVITA -DCAMPAIGN -c "$file" -o "$obj"
  fi
 done
 bash model.sh

@@ -18,3 +18,9 @@ python3 verify.py
 The library install targets write to the selected SDK. If you already have matching headers and libraries, you can skip those targets. The build links the local vitaGL archive. The output is `vita/SoF-Vita.vpk`. The release asset is renamed `SoF-Vita-0.2.0.vpk`.
 
 Pre-rendered labels are included. To regenerate them, install Pillow and place Pretendard-SemiBold.otf under `src/merc/data/base/fonts/om/` before running `python3 local16.py` from `vita/`.
+
+## Reproducing the test build
+
+The original 0.2.0_Test build reused three objects compiled without the additional Cortex-A9 tuning and math errno flags. The build script on main now sets those flags per file explicitly. If building the original tag, omit `-mtune=cortex-a9 -fno-math-errno` for `om_tess.c`, `shared/shared.c` and `sof_pmove.c` to match the released ARM code. Package metadata may vary between builds.
+
+The published VPK has SHA-256 `5507cde6292c9072d1a474d60a3f5a050f7de63b4829dcf7b28cc52586e0949f`.
