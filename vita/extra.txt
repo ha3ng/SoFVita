@@ -1,0 +1,213 @@
+HOME 메인 메뉴
+PAUSE 일시정지
+RETURN 게임 복귀
+SAVE 저장하기
+LOAD 불러오기
+NEW 새 게임
+EXIT 게임 종료
+SET 설정
+EASY0 매우 쉬움
+EASY1 쉬움
+EASY2 보통
+EASY3 어려움
+EASY4 매우 어려움
+CUSTOM 사용자 지정
+LIMIT 임무당 저장 횟수
+SPAWN 적 출현 단계
+POWER 적 강도
+WEAPON 무기 소지 한도
+CHEAT 치트 허용
+START 이 설정으로 시작
+ZERO 0회
+TWO 2회
+FIVE 5회
+EIGHT 8회
+INF 무제한
+LV1 1단계
+LV2 2단계
+LV3 3단계
+LV4 4단계
+LV5 5단계
+TEN 10
+SEVEN 7
+FIV 5
+OFF 끄기
+ON 켜기
+NEWSLOT 새 슬롯에 저장
+SLOT 슬롯
+LEFT 남은 저장 횟수
+EMPTY 저장 파일이 없습니다.
+NOSAVE 남은 저장 횟수가 없습니다.
+FULL 빈 슬롯이 없습니다.
+QOVER 덮어쓸까요?
+QDEL 삭제할까요?
+QNEW 새 게임을 시작할까요?
+QEXIT 게임을 종료할까요?
+QLOAD 저장한 위치로 이동할까요?
+CANCEL 취소
+YES 확인
+HELP ↑ ↓  이동      ×  선택      ○  뒤로
+DELETE □  삭제
+LR ← →  값 변경
+INFO Soldier of Fortune
+NOTE 적 수 · 공격력 · 저장 횟수 적용
+WARN 저장하지 않은 진행 상황은 사라집니다.
+FAIL 파일 작업에 실패했습니다.
+DATE 저장 시각
+SLASH /
+COLON :
+DASH -
+BACK 뒤로
+GPU vitaGL
+CPU CPU
+GPU_MSG vitaGL   ·   960 × 544
+CPU_MSG CPU   ·   480 × 272
+FAST_MSG vitaGL   ·   720 × 408
+NATIVE 해상도       960 × 544
+PERF 해상도       720 × 408
+SOFT 해상도       CPU 고정
+HP 체력
+AMMO 탄약
+BLADE 나이프
+RELOAD 재장전 중
+DEAD 전투 실패     ×   재도전
+CLEAR 구역 확보     ↑   다시 전투
+ENEMY 적
+W0 GLOCK 9mm
+W1 나이프
+W2 DESERT EAGLE
+W3 SPAS 15
+W4 INGRAM M11
+W5 HK53
+W6 SIG 2000
+W7 MINIMI
+W8 JACKHAMMER
+ARMOR 방탄복
+PLUS0 탄약 보충
+PLUS1 체력 회복
+PLUS2 방탄복 획득
+AIM 시점 감도
+MOTION 자이로 감도
+VOL 효과음 음량
+INVERT 상하 반전
+TIP1 ← →   무기 변경
+TIP2 △   재장전
+TIP3 L   조준     R   공격
+TIP4 □   상호작용
+ZONE2 계단 아래 우측으로
+ZONE3 플랫폼 동쪽으로
+MOVING 다음 구역으로 이동
+DISABLED 연출 중이거나 사망한 상태에서는 저장할 수 없습니다.
+POST 그래픽 후처리
+POST_A 선명도와 색 대비를 높입니다.
+POST_B 프레임이 낮아질 수 있습니다.
+TIPFPS SELECT   FPS 표시
+DONE15 임무 완료
+NEXT15 다음 작전
+KIT15 임무에 맞는 장비를 지급합니다.
+GO15 ×    계속하기
+FIN15 캠페인 완료
+EXIT15 ×    메인 메뉴로
+KILLS15 처치
+HEADS15 헤드샷
+ALT15 ↑   보조 공격      ↓   장비 사용
+ITEM15 장비 전환   왼쪽 아래 터치 또는 L + ↓
+ROCKET15 로켓 발사기
+MPG15 MPG
+FLAME15 화염방사기
+FPAK15 섬광탄
+C415 C4
+GOG15 야시경
+CLAY15 지뢰
+MED15 구급약
+GRN15 수류탄
+FLAG15 깃발
+LM15 LM
+MAP15_0 뉴욕 지하철
+MAP15_1 뉴욕 지하철 2
+MAP15_2 열차
+MAP15_3 무기고 1
+MAP15_4 코소보 1
+MAP15_5 코소보 2
+MAP15_6 코소보 3
+MAP15_7 시베리아 1
+MAP15_8 시베리아 2
+MAP15_9 시베리아 3
+MAP15_10 이라크 1-1
+MAP15_11 이라크 1-2
+MAP15_12 이라크 1-3
+MAP15_13 무기고 2
+MAP15_14 뉴욕 1
+MAP15_15 뉴욕 2
+MAP15_16 뉴욕 3
+MAP15_17 수단 1
+MAP15_18 수단 2
+MAP15_19 수단 3
+MAP15_20 무기고 3
+MAP15_21 도쿄 1
+MAP15_22 도쿄 2
+MAP15_23 도쿄 3
+MAP15_24 이라크 2-1
+MAP15_25 이라크 2-2
+MAP15_26 이라크 2-3
+MAP15_27 하노버 1
+MAP15_28 하노버 2
+MAP15_29 하노버 3
+MAP15_30 하노버 4
+MAP15_31 훈련장
+GAME16 게임
+MULTI16 멀티플레이
+STATS16 통계
+TRAIN16 훈련
+CRED16 제작진
+LOCK16 잠금 설정
+NETWORK16 이 버전에서는 네트워크 플레이를 지원하지 않습니다.
+HELP16 ↑ ↓   이동      ×   선택      ○   뒤로
+RACK16 무기고
+ARMS16 무기
+GEAR16 장비
+SEND16 출격
+CONFIRM16 이 장비로 출격하시겠습니까?
+RHELP16 ← →   종류     ↑ ↓   이동     ×   장착 / 해제     □   출격     ○   뒤로
+FULL16 남은 칸이 부족합니다.
+FIX16 나이프는 기본 장비입니다.
+AMMO16 지급 탄약
+QTY16 지급 수량
+SELECT16 장비 선택
+B0 나이프
+B1 9mm 권총
+B2 .44 권총
+B3 산탄총
+B4 저격소총
+B5 돌격소총
+B6 기관권총
+B7 기관총
+B8 자동 산탄총
+B9 화염방사기
+B10 로켓 발사기
+B11 전자기 펄스건
+B12 방탄복
+B13 수류탄
+B14 섬광탄
+B15 야간 투시경
+B16 C4
+B17 구급약
+S0 적 사살
+S1 아군 사살
+S2 목 명중
+S3 급소 명중
+S4 헤드샷
+S5 신체 절단
+S6 저장 사용
+S7 플레이 시간 (초)
+S8 획득 금액
+TITLE16 SOLDIER OF FORTUNE
+PLAY16 캠페인 시작
+NAV16 ↑ ↓   이동     ×   선택     START   게임 복귀
+CONT16 ×   계속
+LANG16 언어
+KO16 한국어
+EN16 English
+DE16 Deutsch
+FR16 Français
+UK16 English (UK)
