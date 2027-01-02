@@ -1,4 +1,4 @@
-# Building SoFVita 0.2.1
+# Building SoFVita 0.2.2
 
 Use a POSIX shell with VitaSDK, the VitaSDK graphics dependencies for vitaGL and vitaShaRK (including math-neon, taiHEN and SceShaccCgExt), Python 3, GNU make, FFmpeg and pngquant. The release was built on macOS. Use a fresh checkout, since some build steps reuse existing object files.
 
@@ -15,7 +15,7 @@ bash build.sh
 python3 verify.py
 ```
 
-The library install targets write to the selected SDK. If you already have matching headers and libraries, you can skip those targets. The build links the local vitaGL archive. The output is `vita/SoF-Vita.vpk`. The release asset is renamed `SoF-Vita-0.2.1.vpk`.
+The library install targets write to the selected SDK. If you already have matching headers and libraries, you can skip those targets. The build links the local vitaGL archive. The output is `vita/SoF-Vita.vpk`. The release asset is renamed `SoF-Vita-0.2.2.vpk`.
 
 Pre-rendered labels are included. To regenerate them, install Pillow and place Pretendard-SemiBold.otf under `src/merc/data/base/fonts/om/` before running `python3 local16.py` from `vita/`.
 

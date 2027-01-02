@@ -3,7 +3,7 @@ set -eu
 cd "$(dirname "$0")"
 export PATH="${VITASDK:-$PWD/../vitasdk}/bin:$PATH"
 bash art12/pack.sh
-vita-mksfoex -s TITLE_ID=${SOF_TITLE_ID:-OMRC10013} -s APP_VER=01.89 'Soldier of Fortune' param.sfo
+vita-mksfoex -s TITLE_ID=${SOF_TITLE_ID:-OMRC10013} -s APP_VER=01.90 'Soldier of Fortune' param.sfo
 dir=sce_sys/livearea/contents
 vita-pack-vpk -s param.sfo -b eboot.bin \
   -a art12/sce_sys/icon0.png=sce_sys/icon0.png \

@@ -382,8 +382,12 @@ static void PM_AttachBoltons(GGInst *oi, PModel *pm)
 			continue;
 		GhoulID pb = obj->FindPart(be.bolt);
 		GhoulID cb = GG_Object(b->rec) ? GG_Object(b->rec)->FindPart(be.boltonBolt) : 0;
-		if (pb && cb)
-			GG_AddBolt(oi, pb, b->rec, cb, b->skin[0] ? b->skin : NULL, be.scale);
+		// AttachChild alone leaves the accessory without a pose. Use the
+		// in-game sequence from the GBM, never the menu model or GSQ name.
+		if (pb && cb) {
+			GhoulID seq = GG_FindSequence(b->rec, b->desc->GetBaseModel());
+			GG_AddBoltPlaying(oi, pb, b->rec, cb, seq, b->skin[0] ? b->skin : NULL, be.scale);
+		}
 	}
 }
 
